@@ -1,0 +1,27 @@
+--- Laporan File Sistem ---
+===========================
+
+Jumlah File di Setiap Folder : 
+5
+
+Ukuran Total Direktori (dalam KB) : 
+0	app1log
+0	app2log
+12K	archives
+0	arsip1zip
+0	arsip2zip
+64K	documents
+12K	images
+12K	logs
+4.0K	report.sh
+4.0K	report.txt
+4.0K	scriptRadit.sh
+4.0K	seacrh.sh
+4.0K	search.sh
+
+Jumlah Total Baris Dalam Semua File Teks : 
+
+Jumlah Total Baris Dalalam Semua File Image : 
+
+Jumlah Total Baris Dalam Semua File Archives : 
+
